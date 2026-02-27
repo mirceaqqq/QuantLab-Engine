@@ -1,0 +1,99 @@
+2026-02-27 21:21:46,940 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 940705), 'bid': 100.03898830837424, 'ask': 100.05906623708803, 'bid_size': 6, 'ask_size': 6}
+2026-02-27 21:21:46,944 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 944374), 'bid': 100.0610200780511, 'ask': 100.08022024206129, 'bid_size': 8, 'ask_size': 6}
+2026-02-27 21:21:46,945 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 945984), 'bid': 100.07020781636791, 'ask': 100.1139399427895, 'bid_size': 5, 'ask_size': 3}
+2026-02-27 21:21:46,947 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 947699), 'bid': 100.07760501698179, 'ask': 100.11572684377076, 'bid_size': 3, 'ask_size': 5}
+2026-02-27 21:21:46,949 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 949218), 'bid': 100.06976836315363, 'ask': 100.08646444930523, 'bid_size': 4, 'ask_size': 8}
+2026-02-27 21:21:46,950 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 950735), 'bid': 100.06912277072922, 'ask': 100.10788567876924, 'bid_size': 5, 'ask_size': 8}
+2026-02-27 21:21:46,952 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 952267), 'bid': 100.10558144135001, 'ask': 100.15506166251194, 'bid_size': 6, 'ask_size': 1}
+2026-02-27 21:21:46,952 INFO SignalEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 952267), 'signal_type': 'BUY'}
+2026-02-27 21:21:46,952 INFO OrderEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 952267), 'order_type': 'BUY', 'quantity': 1}
+2026-02-27 21:21:46,952 INFO FillEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 952267), 'fill_price': 100.1750781686782, 'quantity': 1}
+2026-02-27 21:21:46,953 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 953933), 'bid': 100.14994525946592, 'ask': 100.19788435218551, 'bid_size': 4, 'ask_size': 8}
+2026-02-27 21:21:46,955 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 955402), 'bid': 100.17516026124339, 'ask': 100.20026032205708, 'bid_size': 1, 'ask_size': 5}
+2026-02-27 21:21:46,955 INFO SignalEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 955402), 'signal_type': 'SELL'}
+2026-02-27 21:21:46,955 INFO OrderEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 955402), 'order_type': 'SELL', 'quantity': 1}
+2026-02-27 21:21:46,955 INFO FillEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 955402), 'fill_price': 100.15514374521726, 'quantity': -1}
+2026-02-27 21:21:46,957 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 957054), 'bid': 100.1837966150499, 'ask': 100.2065655841384, 'bid_size': 5, 'ask_size': 7}
+2026-02-27 21:21:46,958 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 958572), 'bid': 100.14258294852385, 'ask': 100.18636725740546, 'bid_size': 5, 'ask_size': 9}
+2026-02-27 21:21:46,960 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 960036), 'bid': 100.16361785227915, 'ask': 100.21026926416249, 'bid_size': 7, 'ask_size': 4}
+2026-02-27 21:21:46,961 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 961762), 'bid': 100.19287357002928, 'ask': 100.20733167355748, 'bid_size': 2, 'ask_size': 2}
+2026-02-27 21:21:46,963 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 963235), 'bid': 100.19532256411877, 'ask': 100.23353177909998, 'bid_size': 1, 'ask_size': 7}
+2026-02-27 21:21:46,964 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 964719), 'bid': 100.21708392453733, 'ask': 100.23084110741407, 'bid_size': 1, 'ask_size': 7}
+2026-02-27 21:21:46,966 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 966208), 'bid': 100.19934883634525, 'ask': 100.21278973623296, 'bid_size': 4, 'ask_size': 2}
+2026-02-27 21:21:46,967 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 967667), 'bid': 100.19293653558711, 'ask': 100.24173947965156, 'bid_size': 2, 'ask_size': 5}
+2026-02-27 21:21:46,969 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 969179), 'bid': 100.15584047188881, 'ask': 100.18227796357215, 'bid_size': 3, 'ask_size': 1}
+2026-02-27 21:21:46,970 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 970647), 'bid': 100.2053686008943, 'ask': 100.21943764285635, 'bid_size': 9, 'ask_size': 5}
+2026-02-27 21:21:46,972 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 972118), 'bid': 100.20104542109763, 'ask': 100.24239890392593, 'bid_size': 7, 'ask_size': 8}
+2026-02-27 21:21:46,973 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 973573), 'bid': 100.23052602600313, 'ask': 100.27049608844732, 'bid_size': 4, 'ask_size': 1}
+2026-02-27 21:21:46,975 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 975085), 'bid': 100.2305986645048, 'ask': 100.25220977030158, 'bid_size': 6, 'ask_size': 5}
+2026-02-27 21:21:46,976 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 976402), 'bid': 100.20053309192171, 'ask': 100.23473729371084, 'bid_size': 4, 'ask_size': 3}
+2026-02-27 21:21:46,977 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 977883), 'bid': 100.17349584055913, 'ask': 100.19493525547338, 'bid_size': 4, 'ask_size': 8}
+2026-02-27 21:21:46,979 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 979352), 'bid': 100.14782214309766, 'ask': 100.17907209019198, 'bid_size': 8, 'ask_size': 7}
+2026-02-27 21:21:46,980 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 980872), 'bid': 100.16130100908175, 'ask': 100.19619684938236, 'bid_size': 8, 'ask_size': 1}
+2026-02-27 21:21:46,980 INFO SignalEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 980872), 'signal_type': 'BUY'}
+2026-02-27 21:21:46,980 INFO OrderEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 980872), 'order_type': 'BUY', 'quantity': 1}
+2026-02-27 21:21:46,980 INFO FillEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 980872), 'fill_price': 100.2162174690673, 'quantity': 1}
+2026-02-27 21:21:46,982 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 982486), 'bid': 100.19454882237396, 'ask': 100.22121138181602, 'bid_size': 2, 'ask_size': 1}
+2026-02-27 21:21:46,983 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 983944), 'bid': 100.19353653048705, 'ask': 100.21122716685039, 'bid_size': 2, 'ask_size': 3}
+2026-02-27 21:21:46,985 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 985412), 'bid': 100.17509248410649, 'ask': 100.21853885675195, 'bid_size': 4, 'ask_size': 2}
+2026-02-27 21:21:46,986 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 986876), 'bid': 100.19278497904374, 'ask': 100.23293390834668, 'bid_size': 8, 'ask_size': 2}
+2026-02-27 21:21:46,988 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 988330), 'bid': 100.20458766015794, 'ask': 100.22543847667335, 'bid_size': 3, 'ask_size': 3}
+2026-02-27 21:21:46,989 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 989797), 'bid': 100.17880965198674, 'ask': 100.2088663085452, 'bid_size': 4, 'ask_size': 6}
+2026-02-27 21:21:46,991 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 991241), 'bid': 100.214319733553, 'ask': 100.25415034576147, 'bid_size': 3, 'ask_size': 5}
+2026-02-27 21:21:46,992 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 992963), 'bid': 100.23741839242483, 'ask': 100.26334426260318, 'bid_size': 8, 'ask_size': 3}
+2026-02-27 21:21:46,994 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 994501), 'bid': 100.2165660154067, 'ask': 100.25082286685736, 'bid_size': 3, 'ask_size': 9}
+2026-02-27 21:21:46,996 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 996027), 'bid': 100.2253492117199, 'ask': 100.24649524380737, 'bid_size': 4, 'ask_size': 7}
+2026-02-27 21:21:46,997 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 997617), 'bid': 100.20749735795863, 'ask': 100.24659341043093, 'bid_size': 4, 'ask_size': 8}
+2026-02-27 21:21:46,999 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 46, 999151), 'bid': 100.22759140811186, 'ask': 100.25885104599422, 'bid_size': 8, 'ask_size': 4}
+2026-02-27 21:21:47,000 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 728), 'bid': 100.25386789684327, 'ask': 100.29667644935671, 'bid_size': 9, 'ask_size': 7}
+2026-02-27 21:21:47,002 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 2296), 'bid': 100.27544630804616, 'ask': 100.28917897719339, 'bid_size': 6, 'ask_size': 8}
+2026-02-27 21:21:47,003 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 3811), 'bid': 100.29915342505386, 'ask': 100.32915207603666, 'bid_size': 2, 'ask_size': 8}
+2026-02-27 21:21:47,005 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 5367), 'bid': 100.294109199922, 'ask': 100.31820618729203, 'bid_size': 8, 'ask_size': 5}
+2026-02-27 21:21:47,006 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 6893), 'bid': 100.33254259831583, 'ask': 100.37400280297126, 'bid_size': 2, 'ask_size': 4}
+2026-02-27 21:21:47,008 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 8679), 'bid': 100.37223865081027, 'ask': 100.41931099229599, 'bid_size': 9, 'ask_size': 8}
+2026-02-27 21:21:47,010 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 10131), 'bid': 100.38067116332951, 'ask': 100.40434522913048, 'bid_size': 9, 'ask_size': 3}
+2026-02-27 21:21:47,011 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 11585), 'bid': 100.35867075495516, 'ask': 100.37100249089836, 'bid_size': 1, 'ask_size': 8}
+2026-02-27 21:21:47,011 INFO SignalEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 11585), 'signal_type': 'SELL'}
+2026-02-27 21:21:47,011 INFO OrderEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 11585), 'order_type': 'SELL', 'quantity': 1}
+2026-02-27 21:21:47,011 INFO FillEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 11585), 'fill_price': 100.33863588787966, 'quantity': -1}
+2026-02-27 21:21:47,013 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 13158), 'bid': 100.35604273316822, 'ask': 100.36835020209476, 'bid_size': 6, 'ask_size': 6}
+2026-02-27 21:21:47,014 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 14653), 'bid': 100.35113333555952, 'ask': 100.36457874189048, 'bid_size': 6, 'ask_size': 1}
+2026-02-27 21:21:47,014 INFO SignalEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 14653), 'signal_type': 'BUY'}
+2026-02-27 21:21:47,014 INFO OrderEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 14653), 'order_type': 'BUY', 'quantity': 1}
+2026-02-27 21:21:47,014 INFO FillEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 14653), 'fill_price': 100.38461619976468, 'quantity': 1}
+2026-02-27 21:21:47,016 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 16224), 'bid': 100.34023594246197, 'ask': 100.38971988108234, 'bid_size': 9, 'ask_size': 1}
+2026-02-27 21:21:47,017 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 21, 47, 17679), 'bid': 100.34171927135415, 'ask': 100.37639596201672, 'bid_size': 8, 'ask_size': 6}
+2026-02-27 21:23:50,028 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 28193), 'bid': 99.96790493399517, 'ask': 100.00283809411597, 'bid_size': 1, 'ask_size': 9}
+2026-02-27 21:23:50,029 INFO SignalEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 28193), 'signal_type': 'SELL'}
+2026-02-27 21:23:50,029 INFO OrderEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 28193), 'order_type': 'SELL', 'quantity': 1}
+2026-02-27 21:23:50,029 INFO FillEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 28193), 'fill_price': 99.94790914350176, 'quantity': -1}
+2026-02-27 21:23:50,030 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 30813), 'bid': 99.96672730401603, 'ask': 99.99991088034956, 'bid_size': 6, 'ask_size': 9}
+2026-02-27 21:23:50,032 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 32515), 'bid': 99.97366842775256, 'ask': 99.98865639379557, 'bid_size': 4, 'ask_size': 1}
+2026-02-27 21:23:50,034 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 34146), 'bid': 99.97542710609845, 'ask': 100.01035284095222, 'bid_size': 4, 'ask_size': 2}
+2026-02-27 21:23:50,035 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 35779), 'bid': 99.96358648110576, 'ask': 99.99862524420955, 'bid_size': 8, 'ask_size': 8}
+2026-02-27 21:23:50,037 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 37417), 'bid': 99.97528386260952, 'ask': 100.0222441132836, 'bid_size': 7, 'ask_size': 4}
+2026-02-27 21:23:50,039 INFO MarketEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 39118), 'bid': 99.97486881885524, 'ask': 100.02117098536303, 'bid_size': 9, 'ask_size': 2}
+2026-02-27 21:23:50,039 INFO SignalEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 39118), 'signal_type': 'BUY'}
+2026-02-27 21:23:50,039 INFO OrderEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 39118), 'order_type': 'BUY', 'quantity': 1}
+2026-02-27 21:23:50,039 INFO FillEvent: {'timestamp': datetime.datetime(2026, 2, 27, 21, 23, 50, 39118), 'fill_price': 100.03617360246156, 'quantity': 1}
+2026-02-27 21:27:04,371 INFO MarketEvent: {'tick': 0, 'asset': 'AAPL', 'bid': 99.99487232004701, 'ask': 100.01641334632713, 'bid_size': 7, 'ask_size': 3, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 4, 371015)}
+2026-02-27 21:27:04,371 INFO MarketEvent: {'tick': 0, 'asset': 'MSFT', 'bid': 99.97928034623351, 'ask': 100.01340958646978, 'bid_size': 4, 'ask_size': 1, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 4, 371015)}
+2026-02-27 21:27:04,371 INFO MarketEvent: {'tick': 0, 'asset': 'GOOG', 'bid': 99.97108167003255, 'ask': 100.02024312681696, 'bid_size': 5, 'ask_size': 7, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 4, 371015)}
+2026-02-27 21:27:04,373 INFO MarketEvent: {'tick': 1, 'asset': 'AAPL', 'bid': 100.0009400578942, 'ask': 100.0505520139405, 'bid_size': 4, 'ask_size': 5, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 4, 373175)}
+2026-02-27 21:27:04,373 INFO MarketEvent: {'tick': 1, 'asset': 'MSFT', 'bid': 100.01356845422755, 'ask': 100.05190911037901, 'bid_size': 4, 'ask_size': 5, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 4, 373175)}
+2026-02-27 21:27:04,373 INFO MarketEvent: {'tick': 1, 'asset': 'GOOG', 'bid': 100.00406113096021, 'ask': 100.04735752446241, 'bid_size': 9, 'ask_size': 1, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 4, 373175)}
+2026-02-27 21:27:35,334 INFO MarketEvent: {'tick': 0, 'asset': 'AAPL', 'bid': 100.01323953090777, 'ask': 100.03726998068335, 'bid_size': 5, 'ask_size': 1, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 35, 334362)}
+2026-02-27 21:27:35,334 INFO MarketEvent: {'tick': 0, 'asset': 'MSFT', 'bid': 99.9735910625102, 'ask': 100.01075745837437, 'bid_size': 2, 'ask_size': 8, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 35, 334362)}
+2026-02-27 21:27:35,334 INFO MarketEvent: {'tick': 0, 'asset': 'GOOG', 'bid': 99.98026774240853, 'ask': 100.02218523142355, 'bid_size': 6, 'ask_size': 8, 'timestamp': datetime.datetime(2026, 2, 27, 21, 27, 35, 334362)}
+2026-02-27 21:27:35,334 INFO SignalEvent: {'tick': 0, 'signal_type': 'BUY', 'asset': 'AAPL', 'price': 100.02525475579556}
+2026-02-27 21:28:09,862 INFO MarketEvent: {'tick': 0, 'asset': 'AAPL', 'bid': 99.98717625982754, 'ask': 100.00057855747976, 'bid_size': 7, 'ask_size': 5, 'timestamp': datetime.datetime(2026, 2, 27, 21, 28, 9, 862524)}
+2026-02-27 21:28:09,862 INFO MarketEvent: {'tick': 0, 'asset': 'MSFT', 'bid': 99.98471451629749, 'ask': 100.02291248237395, 'bid_size': 7, 'ask_size': 3, 'timestamp': datetime.datetime(2026, 2, 27, 21, 28, 9, 862524)}
+2026-02-27 21:28:09,862 INFO MarketEvent: {'tick': 0, 'asset': 'GOOG', 'bid': 99.98740692578276, 'ask': 100.02640858235797, 'bid_size': 8, 'ask_size': 6, 'timestamp': datetime.datetime(2026, 2, 27, 21, 28, 9, 862524)}
+2026-02-27 21:28:09,869 INFO MarketEvent: {'tick': 1, 'asset': 'AAPL', 'bid': 99.97291955726926, 'ask': 100.00330674099008, 'bid_size': 1, 'ask_size': 8, 'timestamp': datetime.datetime(2026, 2, 27, 21, 28, 9, 869278)}
+2026-02-27 21:28:09,869 INFO MarketEvent: {'tick': 1, 'asset': 'MSFT', 'bid': 100.0108596017087, 'ask': 100.05070253005128, 'bid_size': 8, 'ask_size': 5, 'timestamp': datetime.datetime(2026, 2, 27, 21, 28, 9, 869278)}
+2026-02-27 21:28:09,869 INFO MarketEvent: {'tick': 1, 'asset': 'GOOG', 'bid': 100.03156865816281, 'ask': 100.04350277449448, 'bid_size': 9, 'ask_size': 5, 'timestamp': datetime.datetime(2026, 2, 27, 21, 28, 9, 869278)}
+2026-02-27 21:28:09,869 INFO SignalEvent: {'tick': 1, 'signal_type': 'SELL', 'asset': 'AAPL', 'price': 99.98811314912967}
+2026-02-27 21:29:07,457 INFO MarketEvent: {'tick': 0, 'asset': 'AAPL', 'bid': 99.95794964225549, 'ask': 99.99635827576292, 'bid_size': 1, 'ask_size': 8, 'timestamp': datetime.datetime(2026, 2, 27, 21, 29, 7, 457469)}
+2026-02-27 21:29:07,457 INFO MarketEvent: {'tick': 0, 'asset': 'MSFT', 'bid': 100.0257544376814, 'ask': 100.06600463344947, 'bid_size': 7, 'ask_size': 8, 'timestamp': datetime.datetime(2026, 2, 27, 21, 29, 7, 457469)}
+2026-02-27 21:29:07,457 INFO MarketEvent: {'tick': 0, 'asset': 'GOOG', 'bid': 99.98835230200655, 'ask': 100.02427310469827, 'bid_size': 3, 'ask_size': 2, 'timestamp': datetime.datetime(2026, 2, 27, 21, 29, 7, 457469)}
+2026-02-27 21:29:07,457 INFO SignalEvent: {'tick': 0, 'signal_type': 'SELL', 'asset': 'AAPL', 'price': 99.9771539590092}
